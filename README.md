@@ -39,3 +39,5 @@ autonomous trading agents · LLMs on consumer GPUs · where multi-agent breaks
 🌐 **[mode-ai-creator.github.io](https://mode-ai-creator.github.io)**
 
 <sub>most of what I make starts as a "what if I could…"</sub>
+
+<!-- v2 -->
