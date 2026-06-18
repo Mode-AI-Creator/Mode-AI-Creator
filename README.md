@@ -1,14 +1,9 @@
-<!--
-  GitHub Profile README
-  仓库名 = 用户名 Mode-AI-Creator,根目录 README.md 显示在个人主页顶部。
--->
+## `> whoami`
 
-```
-> whoami
-Mode Wang — AI Engineering
+**Mode Wang** — AI Engineering
+
 Building AI that sees, decides, and acts.
-// We shape our tools, then our tools shape us.
-```
+*We shape our tools, then our tools shape us.*
 
 ### `~/projects`
 
@@ -21,20 +16,19 @@ Building AI that sees, decides, and acts.
 
 ### `~/stack`
 
-```
-Algorithms   Transformer · Stable Diffusion · TurboQuant · MTP · RoPE · FP8
-AI Agent     Multi-Agent · Function Calling · MCP · RAG · vLLM · llama.cpp
-CV / ML      YOLO11 · DINOv2 · PyTorch · Ultralytics
-Engineering  TypeScript · Python · FastAPI · Docker · CUDA
-```
+`Algorithms` Transformer · Stable Diffusion · TurboQuant · MTP · RoPE · FP8
+
+`AI Agent` Multi-Agent · Function Calling · MCP · RAG · vLLM · llama.cpp
+
+`CV / ML` YOLO11 · DINOv2 · PyTorch · Ultralytics
+
+`Engineering` TypeScript · Python · FastAPI · Docker · CUDA
 
 ### `~/exploring`
 
-```
 autonomous trading agents · LLMs on consumer GPUs · where multi-agent breaks
-```
 
-###
+---
 
 🌐 **[mode-ai-creator.github.io](https://mode-ai-creator.github.io)**
 
